@@ -260,32 +260,7 @@ export default defineConfig({
       },
 
 
-      {
-        text: '测试',
-        items: [
-          {
-            // 分组标题1
-            text: '软件测试',
-            items: [
-              { text: '软件测试学习路线', link: '/测试/软件测试/软件测试学习路线' },
-            ],
-          },
-          {
-            // 分组标题2
-            text: '自动化测试',
-            items: [
-              { text: '自动化测试', link: '/测试/自动化测试/自动化测试学习路线' },
-            ],
-          },
-          {
-            // 分组标题3
-            text: '性能测试',
-            items: [
-              { text: '数据分析', link: '/Markdown/时间线' },
-            ],
-          },
-        ],
-      },
+
 
             {
         text: '人工智能',
